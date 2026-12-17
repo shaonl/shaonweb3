@@ -40,4 +40,3 @@ cv:
   <iframe src="{{< meta cv.pdf >}}" style="border: 0.5px"></iframe>
 </div>
 ```
-
